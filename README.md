@@ -23,6 +23,10 @@ I enjoy **learning new technologies**, solving problems with code, and exploring
 
 ## 🎓 Certifications
 
+- **AWS Academy Graduate – Machine Learning Foundations | Amazon Web Services (AWS, Nov 2026)**
+
+- **Getting Started with Hugging Face ***{workshop}***  (IIT Madras, Sep 2026)**
+
 - **Data Science Job Simulation - BCGx	(Forage, Sept 2026)**
 
 - **AWS Academy Graduate – Cloud Foundations | Amazon Web Services (AWS, May 2026)**  
