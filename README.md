@@ -62,6 +62,7 @@ Hey, I'm **Sneha Arora** 😇 — a **Data Science diploma student at IIT Madras
 #### 🏢 Workspace Rental Price Prediction
 `Python` • `Pandas` • `Scikit-learn` • `LightGBM` • `Jupyter`
 
+> **NOTE: As per the academic policies I’ll make the ML notebook public by the end of JAN’27** .
 > Predicting which **price tier** a workspace belongs to, using **278K+ records**.
 
 - 🔍 Identified data types and cleaned the raw data
